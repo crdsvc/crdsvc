@@ -14,4 +14,4 @@ Software engineer focused on backend systems and infrastructure.
 
 ## Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=crdsvc&show_icons=true&theme=dark&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=crdsvc&show_icons=true&theme=dark&hide_border=true&count_private=true)
