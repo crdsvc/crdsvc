@@ -1,16 +1,17 @@
-## Hi there 👋
+# DC
 
-<!--
-**crdsvc/crdsvc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer focused on backend systems and infrastructure.
 
-Here are some ideas to get you started:
+## Tech
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages:** Go, Python
+- **Platform:** Kubernetes, AWS, Docker
+- **Interests:** distributed systems, dev tooling
+
+## Links
+
+[![LeetCode Stats](https://leetcard.jacoblin.cool/crdsvc?theme=light&ext=heatmap&font=baloo_2)](https://leetcode.com/u/crdsvc/)
+
+## Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=crdsvc&show_icons=true&theme=dark&hide_border=true)
